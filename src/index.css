@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* Custom base styles and small utility classes */
+:root {
+	--brand-500: #6d28d9; /* indigo-ish */
+	--brand-600: #4f46e5;
+	--accent-500: #06b6d4; /* cyan */
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.btn-gradient {
+	background: linear-gradient(90deg, var(--brand-600), #7c3aed);
+	color: white;
+	border: none;
+}
+
+.card-hover {
+	transition: transform .22s ease, box-shadow .22s ease;
+}
+.card-hover:hover {
+	transform: translateY(-6px) scale(1.01);
+	box-shadow: 0 12px 30px rgba(79,70,229,0.12);
+}
+
+.price-tag {
+	background: linear-gradient(90deg, #10b981, #06b6d4);
+	color: white;
+	padding: .25rem .6rem;
+	border-radius: .5rem;
+	font-weight: 700;
+}
+
+.hero-wave {
+	display: block;
+	width: 100%;
+	margin-bottom: -1px;
+}
